@@ -1,0 +1,27 @@
+# =========================
+# Back-end: C# .NET
+# =========================
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+appsettings.Development.json
+*.log
+
+# =========================
+# Front-end: React / Node
+# =========================
+node_modules/
+dist/
+build/
+.npm
+.yarn
+
+# =========================
+# Variáveis de Ambiente e OS
+# =========================
+.env
+.env.local
+.DS_Store
+Thumbs.db
